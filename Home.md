@@ -4,6 +4,15 @@ Welcome to the book-library-web-service-alpaca wiki!
 
 This is the Wiki of book-library-web-service developed by team Alpaca. You can find all documentations of tech design/FAQ and relase notes here.
 
+## Documentations
 
+Initial design docs
+Press release / FAQ
+
+## Contacts
+Zhe Song: song.zhe2@husky.neu.edu
+Haoxiang Ma: 
+Anran Su:
+Jinhao Liu:
 
  
