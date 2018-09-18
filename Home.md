@@ -6,13 +6,13 @@ This is the Wiki of book-library-web-service developed by team Alpaca. You can f
 
 ## Documentations
 
-Initial design docs 
-Press release / FAQ
+Initial design docs  
+Press release / FAQ 
 
 ## Contacts
-Zhe Song: song.zhe2@husky.neu.edu 
-Haoxiang Ma: 
-Anran Su: 
-Jinhao Liu: liu.jinh@husky.neu.edu
+ Zhe Song: song.zhe2@husky.neu.edu  
+ Haoxiang Ma:  
+ Anran Su: su.an@husky.neu.edu   
+ Jinhao Liu: liu.jinh@husky.neu.edu 
 
  
