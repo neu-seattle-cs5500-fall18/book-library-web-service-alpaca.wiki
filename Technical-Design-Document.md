@@ -22,6 +22,12 @@ In order to finish this task, we are planning to implement
 + **Database storage**
 
 # <a id ="technology"> Technologies</a>
+In order to reach our goals, we are planning to use the following technologies:
+
++ ```Python 3.6.x```
++ ```Flask```
++ ```PostgreSQL```
++ ```Redis```
 
 # <a id ="arch">Architecture </a>
 
