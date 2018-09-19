@@ -17,9 +17,9 @@ Finally, a web-based system will be available online so that users can interact 
 
 In order to finish this task, we are planning to implement
 
-+ RESTful APIs
-+ Web UI
-+ Database storage
++ **RESTful APIs**
++ **Web UI**
++ **Database storage**
 
 # <a id ="technology"> Technologies</a>
 
