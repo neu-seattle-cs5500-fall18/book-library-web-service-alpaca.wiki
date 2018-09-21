@@ -32,7 +32,11 @@ In order to reach our goals, we are planning to use the following technologies:
 # <a id ="arch">Architecture </a>  
 ![](https://github.com/songzhe007/Song-zhe-webdev/blob/master/2018921162941327.png?raw=true)
 
-# <a id ="area">Ambiguous Areas </a>
+# <a id ="area">Ambiguous Areas </a>  
+**[Scalability]**  
+What are the maximum throughput of user's requests per second?  
+**[Latency]**  
+Is there any latency requirement for each query?  
 
 # <a id ="question"> Open Questions </a>
 1. What would you expect to happen when you visit our website ?
