@@ -29,7 +29,8 @@ In order to reach our goals, we are planning to use the following technologies:
 + ```PostgreSQL```
 + ```Redis```
 
-# <a id ="arch">Architecture </a>
+# <a id ="arch">Architecture </a>  
+![](https://drive.google.com/file/d/1wZQ2xyIGOBygHoZbX5hMWIXTa1DRRbUy/view?usp=sharing)
 
 # <a id ="area">Ambiguous Areas </a>
 
