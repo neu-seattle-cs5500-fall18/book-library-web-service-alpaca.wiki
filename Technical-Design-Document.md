@@ -33,4 +33,5 @@ In order to reach our goals, we are planning to use the following technologies:
 
 # <a id ="area">Ambiguous Areas </a>
 
-# <a id ="question"> Open Questions </a> 
+# <a id ="question"> Open Questions </a>
+1. What would you expect to happen when you visit our website ?
