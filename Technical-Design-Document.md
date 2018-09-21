@@ -30,7 +30,7 @@ In order to reach our goals, we are planning to use the following technologies:
 + ```Redis```
 
 # <a id ="arch">Architecture </a>  
-![](https://drive.google.com/file/d/1wZQ2xyIGOBygHoZbX5hMWIXTa1DRRbUy/view?usp=sharing)
+![](https://github.com/songzhe007/Song-zhe-webdev/blob/master/2018921162941327.png?raw=true)
 
 # <a id ="area">Ambiguous Areas </a>
 
